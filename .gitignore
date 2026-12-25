@@ -4,3 +4,7 @@
 .ruff_cache/
 __pycache__/
 *.pyc
+
+# general
+.DS_Store
+*.env
